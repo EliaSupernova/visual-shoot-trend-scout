@@ -1,0 +1,32 @@
+{
+  "name": "visual-shoot-trend-scout",
+  "version": "1.0.0",
+  "description": "Turn permitted evidence fixtures into auditable visual shoot cards.",
+  "author": {
+    "name": "Visual Scout Contributors"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "fashion",
+    "visual-research",
+    "shoot-planning",
+    "provenance"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Visual Shoot-Trend Scout",
+    "shortDescription": "Create attributable, approval-gated shoot cards",
+    "longDescription": "Locally score permitted evidence fixtures, extract reusable mechanics, and produce three auditable shoot cards. Live collection and publishing remain disabled.",
+    "developerName": "Visual Scout Contributors",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Run the synthetic Visual Shoot-Trend Scout demo",
+      "Explain the three generated shoot cards"
+    ]
+  }
+}

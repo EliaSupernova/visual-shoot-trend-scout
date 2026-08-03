@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "e-01",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-01",
+    "source_url": "synthetic://post/01",
+    "observed_at": "2026-08-01T00:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13000,
+      "likes": 500
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-02",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-02",
+    "source_url": "synthetic://post/02",
+    "observed_at": "2026-08-02T01:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12020,
+      "likes": 501
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-03",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-03",
+    "source_url": "synthetic://post/03",
+    "observed_at": "2026-08-03T02:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11040,
+      "likes": 502
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-04",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-04",
+    "source_url": "synthetic://post/04",
+    "observed_at": "2026-08-01T03:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10060,
+      "likes": 503
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-05",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-05",
+    "source_url": "synthetic://post/05",
+    "observed_at": "2026-08-02T04:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9080,
+      "likes": 504
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-06",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-06",
+    "source_url": "synthetic://post/06",
+    "observed_at": "2026-08-03T05:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13100,
+      "likes": 505
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-07",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-07",
+    "source_url": "synthetic://post/07",
+    "observed_at": "2026-08-01T06:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12120,
+      "likes": 506
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-08",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-08",
+    "source_url": "synthetic://post/08",
+    "observed_at": "2026-08-02T07:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11140,
+      "likes": 507
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-09",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-09",
+    "source_url": "synthetic://post/09",
+    "observed_at": "2026-08-03T08:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10160,
+      "likes": 508
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-10",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-10",
+    "source_url": "synthetic://post/10",
+    "observed_at": "2026-08-01T09:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9180,
+      "likes": 509
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-11",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-11",
+    "source_url": "synthetic://post/11",
+    "observed_at": "2026-08-02T10:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13200,
+      "likes": 510
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-12",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-12",
+    "source_url": "synthetic://post/12",
+    "observed_at": "2026-08-03T11:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12220,
+      "likes": 511
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-13",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-13",
+    "source_url": "synthetic://post/13",
+    "observed_at": "2026-08-01T12:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11240,
+      "likes": 512
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-14",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-14",
+    "source_url": "synthetic://post/14",
+    "observed_at": "2026-08-02T13:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10260,
+      "likes": 513
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-15",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-15",
+    "source_url": "synthetic://post/15",
+    "observed_at": "2026-08-03T14:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9280,
+      "likes": 514
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-16",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-16",
+    "source_url": "synthetic://post/16",
+    "observed_at": "2026-08-01T15:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13300,
+      "likes": 515
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-17",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-17",
+    "source_url": "synthetic://post/17",
+    "observed_at": "2026-08-02T16:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12320,
+      "likes": 516
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-18",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-18",
+    "source_url": "synthetic://post/18",
+    "observed_at": "2026-08-03T17:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11340,
+      "likes": 517
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-19",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-19",
+    "source_url": "synthetic://post/19",
+    "observed_at": "2026-08-01T18:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10360,
+      "likes": 518
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-20",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-20",
+    "source_url": "synthetic://post/20",
+    "observed_at": "2026-08-02T19:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9380,
+      "likes": 519
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-21",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-21",
+    "source_url": "synthetic://post/21",
+    "observed_at": "2026-08-03T20:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13400,
+      "likes": 520
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-22",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-22",
+    "source_url": "synthetic://post/22",
+    "observed_at": "2026-08-01T21:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12420,
+      "likes": 521
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-23",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-23",
+    "source_url": "synthetic://post/23",
+    "observed_at": "2026-08-02T22:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11440,
+      "likes": 522
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-24",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-24",
+    "source_url": "synthetic://post/24",
+    "observed_at": "2026-08-03T23:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10460,
+      "likes": 523
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-25",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-25",
+    "source_url": "synthetic://post/25",
+    "observed_at": "2026-08-01T00:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9480,
+      "likes": 524
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-26",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-26",
+    "source_url": "synthetic://post/26",
+    "observed_at": "2026-08-02T01:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13500,
+      "likes": 525
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-27",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-27",
+    "source_url": "synthetic://post/27",
+    "observed_at": "2026-08-03T02:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12520,
+      "likes": 526
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-28",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-28",
+    "source_url": "synthetic://post/28",
+    "observed_at": "2026-08-01T03:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11540,
+      "likes": 527
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-29",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-29",
+    "source_url": "synthetic://post/29",
+    "observed_at": "2026-08-02T04:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10560,
+      "likes": 528
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-30",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-30",
+    "source_url": "synthetic://post/30",
+    "observed_at": "2026-08-03T05:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9580,
+      "likes": 529
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-31",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-31",
+    "source_url": "synthetic://post/31",
+    "observed_at": "2026-08-01T06:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13600,
+      "likes": 530
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-32",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-32",
+    "source_url": "synthetic://post/32",
+    "observed_at": "2026-08-02T07:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12620,
+      "likes": 531
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-33",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-33",
+    "source_url": "synthetic://post/33",
+    "observed_at": "2026-08-03T08:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11640,
+      "likes": 532
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-34",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-34",
+    "source_url": "synthetic://post/34",
+    "observed_at": "2026-08-01T09:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10660,
+      "likes": 533
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-35",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-35",
+    "source_url": "synthetic://post/35",
+    "observed_at": "2026-08-02T10:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9680,
+      "likes": 534
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-36",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-36",
+    "source_url": "synthetic://post/36",
+    "observed_at": "2026-08-03T11:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13700,
+      "likes": 535
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-37",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-37",
+    "source_url": "synthetic://post/37",
+    "observed_at": "2026-08-01T12:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12720,
+      "likes": 536
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-38",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-38",
+    "source_url": "synthetic://post/38",
+    "observed_at": "2026-08-02T13:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11740,
+      "likes": 537
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-39",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-39",
+    "source_url": "synthetic://post/39",
+    "observed_at": "2026-08-03T14:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10760,
+      "likes": 538
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-40",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-40",
+    "source_url": "synthetic://post/40",
+    "observed_at": "2026-08-01T15:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9780,
+      "likes": 539
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-41",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-41",
+    "source_url": "synthetic://post/41",
+    "observed_at": "2026-08-02T16:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 13800,
+      "likes": 540
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-42",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-42",
+    "source_url": "synthetic://post/42",
+    "observed_at": "2026-08-03T17:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 12820,
+      "likes": 541
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-43",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-43",
+    "source_url": "synthetic://post/43",
+    "observed_at": "2026-08-01T18:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-1",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 11840,
+      "likes": 542
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-44",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-44",
+    "source_url": "synthetic://post/44",
+    "observed_at": "2026-08-02T19:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-2",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 10860,
+      "likes": 543
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-45",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-45",
+    "source_url": "synthetic://post/45",
+    "observed_at": "2026-08-03T20:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-3",
+    "platform": "fixture-a",
+    "metrics": {
+      "views": 9880,
+      "likes": 544
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  },
+  {
+    "id": "e-46",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-46",
+    "source_url": "synthetic://post/46",
+    "observed_at": "2026-08-01T21:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-4",
+    "platform": "fixture-b",
+    "metrics": {
+      "views": 13900,
+      "likes": 545
+    },
+    "mechanics": {
+      "setting": "glass lobby",
+      "camera": "waist-height locked frame",
+      "edit": "three cuts on movement",
+      "wardrobe": "monochrome tailored layers",
+      "audio": "instrumental pulse",
+      "shootability": 90,
+      "saturation": 2,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "tailoring",
+      "recent_work_key": "lobby-motion"
+    }
+  },
+  {
+    "id": "e-47",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-47",
+    "source_url": "synthetic://post/47",
+    "observed_at": "2026-08-02T22:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-5",
+    "platform": "fixture-b",
+    "metrics": {
+      "views": 12920,
+      "likes": 546
+    },
+    "mechanics": {
+      "setting": "quiet cafe exterior",
+      "camera": "low three-quarter handheld",
+      "edit": "walk-pause-detail sequence",
+      "wardrobe": "soft knit with structured coat",
+      "audio": "soft spoken texture",
+      "shootability": 90,
+      "saturation": 3,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "knitwear",
+      "recent_work_key": "cafe-walk"
+    }
+  },
+  {
+    "id": "e-48",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-48",
+    "source_url": "synthetic://post/48",
+    "observed_at": "2026-08-03T23:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-6",
+    "platform": "fixture-b",
+    "metrics": {
+      "views": 11940,
+      "likes": 547
+    },
+    "mechanics": {
+      "setting": "bright studio corner",
+      "camera": "eye-level slow push",
+      "edit": "detail-wide-detail loop",
+      "wardrobe": "tonal movement set",
+      "audio": "minimal beat",
+      "shootability": 100,
+      "saturation": 1,
+      "boundary_tags": [
+        "studio"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "studio-detail"
+    }
+  },
+  {
+    "id": "e-49",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-49",
+    "source_url": "synthetic://post/49",
+    "observed_at": "2026-08-01T00:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-7",
+    "platform": "fixture-b",
+    "metrics": {
+      "views": 10960,
+      "likes": 548
+    },
+    "mechanics": {
+      "setting": "concrete stairwell",
+      "camera": "high-angle static frame",
+      "edit": "match cuts on steps",
+      "wardrobe": "sport tailoring",
+      "audio": "percussive transition",
+      "shootability": 80,
+      "saturation": 4,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "wellness"
+      ],
+      "location": "generic-city",
+      "inventory_category": "movement",
+      "recent_work_key": "stairs"
+    }
+  },
+  {
+    "id": "e-50",
+    "tenant_id": "demo-tenant",
+    "source_id": "synthetic-post-50",
+    "source_url": "synthetic://post/50",
+    "observed_at": "2026-08-02T01:00:00Z",
+    "rights_status": "permitted",
+    "synthetic": true,
+    "account": "synthetic-source-8",
+    "platform": "fixture-b",
+    "metrics": {
+      "views": null,
+      "likes": 549
+    },
+    "mechanics": {
+      "setting": "covered walkway",
+      "camera": "side-on tracking",
+      "edit": "four-beat silhouette sequence",
+      "wardrobe": "longline neutral layers",
+      "audio": "ambient rhythm",
+      "shootability": 80,
+      "saturation": 5,
+      "boundary_tags": [
+        "public_space"
+      ],
+      "brand_tags": [
+        "minimal"
+      ],
+      "location": "generic-city",
+      "inventory_category": "outerwear",
+      "recent_work_key": "walkway"
+    }
+  }
+]

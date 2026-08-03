@@ -1,0 +1,22 @@
+{
+  "id": "generic-demo-context",
+  "version": 1,
+  "boundaries": [
+    "private_life",
+    "nudity"
+  ],
+  "brand_world": [
+    "minimal",
+    "wellness"
+  ],
+  "location": "generic-city",
+  "inventory_categories": [
+    "tailoring",
+    "knitwear",
+    "movement",
+    "outerwear"
+  ],
+  "recent_work": [
+    "not-a-fixture-mechanic"
+  ]
+}

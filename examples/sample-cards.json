@@ -1,0 +1,170 @@
+[
+  {
+    "id": "card-1",
+    "tenant_id": "demo-tenant",
+    "version": 1,
+    "context_version": 1,
+    "content_hash": "35bb2e60f83ba32e90e3160a5f73323bd44f995d7823118744ecc63c5b6a0eda",
+    "mechanic_key": "bright studio corner|eye-level slow push|detail-wide-detail loop",
+    "title": "Original format 1: bright studio corner",
+    "rankable": true,
+    "score": 82.75,
+    "score_version": "1.0",
+    "components": {
+      "relative": 50,
+      "velocity": null,
+      "acceleration": null,
+      "recurrence": 80,
+      "fit": 100,
+      "shootability": 90,
+      "novelty": 100,
+      "evidence_freshness": 100
+    },
+    "caps": [],
+    "missing_flags": [
+      "velocity",
+      "acceleration"
+    ],
+    "sources": [
+      "synthetic-post-03"
+    ],
+    "source_urls": [
+      "synthetic://post/03"
+    ],
+    "location": "generic-city",
+    "wardrobe": "tonal movement set",
+    "poses": [
+      "enter frame naturally",
+      "pause in profile",
+      "turn toward lens"
+    ],
+    "shot_list": [
+      "wide establishing",
+      "medium movement",
+      "close detail"
+    ],
+    "camera_placement": "eye-level slow push",
+    "edit_structure": "detail-wide-detail loop",
+    "audio_direction": "minimal beat",
+    "hook": "Open on movement, then reveal the styling contrast.",
+    "cover": "Clean full-body frame with negative space.",
+    "caption": "A concise observation about the setting and silhouette.",
+    "originality_translation": "Reuse only the abstract camera and edit mechanic; change wording, styling combination, and finished concept.",
+    "risks": [
+      "confirm location permission"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "card-2",
+    "tenant_id": "demo-tenant",
+    "version": 1,
+    "context_version": 1,
+    "content_hash": "efe5b769344d3b1b295aea823751b2e8a54e872c8ec61ebff1f01592c8954380",
+    "mechanic_key": "glass lobby|waist-height locked frame|three cuts on movement",
+    "title": "Original format 2: glass lobby",
+    "rankable": true,
+    "score": 82.42,
+    "score_version": "1.0",
+    "components": {
+      "relative": 50,
+      "velocity": null,
+      "acceleration": null,
+      "recurrence": 80,
+      "fit": 100,
+      "shootability": 90,
+      "novelty": 100,
+      "evidence_freshness": 100
+    },
+    "caps": [],
+    "missing_flags": [
+      "velocity",
+      "acceleration"
+    ],
+    "sources": [
+      "synthetic-post-01"
+    ],
+    "source_urls": [
+      "synthetic://post/01"
+    ],
+    "location": "generic-city",
+    "wardrobe": "monochrome tailored layers",
+    "poses": [
+      "enter frame naturally",
+      "pause in profile",
+      "turn toward lens"
+    ],
+    "shot_list": [
+      "wide establishing",
+      "medium movement",
+      "close detail"
+    ],
+    "camera_placement": "waist-height locked frame",
+    "edit_structure": "three cuts on movement",
+    "audio_direction": "instrumental pulse",
+    "hook": "Open on movement, then reveal the styling contrast.",
+    "cover": "Clean full-body frame with negative space.",
+    "caption": "A concise observation about the setting and silhouette.",
+    "originality_translation": "Reuse only the abstract camera and edit mechanic; change wording, styling combination, and finished concept.",
+    "risks": [
+      "confirm location permission"
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "card-3",
+    "tenant_id": "demo-tenant",
+    "version": 1,
+    "context_version": 1,
+    "content_hash": "ee12fefbfbd587eb2bb3c2779e4f4436419b8c80f3b1e8968ff40f2d6f2f6e38",
+    "mechanic_key": "quiet cafe exterior|low three-quarter handheld|walk-pause-detail sequence",
+    "title": "Original format 3: quiet cafe exterior",
+    "rankable": true,
+    "score": 80.12,
+    "score_version": "1.0",
+    "components": {
+      "relative": 50,
+      "velocity": null,
+      "acceleration": null,
+      "recurrence": 80,
+      "fit": 100,
+      "shootability": 90,
+      "novelty": 100,
+      "evidence_freshness": 100
+    },
+    "caps": [],
+    "missing_flags": [
+      "velocity",
+      "acceleration"
+    ],
+    "sources": [
+      "synthetic-post-02"
+    ],
+    "source_urls": [
+      "synthetic://post/02"
+    ],
+    "location": "generic-city",
+    "wardrobe": "soft knit with structured coat",
+    "poses": [
+      "enter frame naturally",
+      "pause in profile",
+      "turn toward lens"
+    ],
+    "shot_list": [
+      "wide establishing",
+      "medium movement",
+      "close detail"
+    ],
+    "camera_placement": "low three-quarter handheld",
+    "edit_structure": "walk-pause-detail sequence",
+    "audio_direction": "soft spoken texture",
+    "hook": "Open on movement, then reveal the styling contrast.",
+    "cover": "Clean full-body frame with negative space.",
+    "caption": "A concise observation about the setting and silhouette.",
+    "originality_translation": "Reuse only the abstract camera and edit mechanic; change wording, styling combination, and finished concept.",
+    "risks": [
+      "confirm location permission"
+    ],
+    "confidence": "high"
+  }
+]
